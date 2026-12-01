@@ -1,0 +1,1 @@
+const CACHE='zagiyo-v1';const ASSETS=['./','./index.html','./music/study_corner.mp3','./music/deep_focus.mp3','./music/peaceful.mp3','./music/classical_retreat.mp3'];self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS))));self.addEventListener('fetch',e=>e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request))));
